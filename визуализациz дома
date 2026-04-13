@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Мой дом</title>
+    <style>
+        body {
+            background: #1a1a2e;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+        .house {
+            position: relative;
+            width: 300px;
+            height: 250px;
+        }
+        .стена {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 300px;
+            height: 180px;
+            background-color: #b87333;
+            border: 2px solid #5a3e1b;
+        }
+        .крыша {
+            position: absolute;
+            bottom: 180px;
+            left: -20px;
+            width: 0;
+            height: 0;
+            border-left: 170px solid transparent;
+            border-right: 170px solid transparent;
+            border-bottom: 120px solid #6b3e1a;
+        }
+        .дымоход {
+            position: absolute;
+            bottom: 220px;
+            left: 200px;
+            width: 40px;
+            height: 70px;
+            background-color: #8b5a2b;
+            border: 1px solid #4e2e12;
+        }
+        .окно {
+            position: absolute;
+            bottom: 90px;
+            left: 120px;
+            width: 50px;
+            height: 50px;
+            background-color: #ffe6b3;
+            border-radius: 50%;
+            border: 3px solid #4e2e12;
+        }
+        .дверь {
+            position: absolute;
+            bottom: 0;
+            left: 40px;
+            width: 50px;
+            height: 80px;
+            background-color: #5d3a1a;
+            border: 2px solid #3a2410;
+        }
+    </style>
+</head>
+<body>
+    <div class="house">
+        <div class="дымоход"></div>
+        <div class="крыша"></div>
+        <div class="стена"></div>
+        <div class="окно"></div>
+        <div class="дверь"></div>
+    </div>
+    <div class="дом построен"></div>
+</body>
+</html>
